@@ -1,38 +1,63 @@
-# Hi there, I'm [Prahalad Anand](https://portfolio-website-seven-alpha-50.vercel.app/)👋
+# Hi, I'm Prahalad Anand 👋
 
-🚀 **Web Developer | Machine Learning**  
-🌟 Passionate about building unique projects and solving real-world problems.  
+**Computational Engineering @ UT Austin (Class of 2029)**  
+AI/ML · NLP & LLMs · Mechanistic Interpretability · Robotics
 
----
+I build and evaluate machine learning systems, from LLM uncertainty benchmarking and sparse autoencoder steering to ROS 2 autonomous navigation tooling. I'm interested in research where models have to be measured, understood, and made reliable in the real world.
 
-## 🎯 Let's Connect!
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/prahalad-anand-524636297/) 
----
-
-## 🛠️ Technologies & Tools
-- **Languages**: JavaScript, Python, Java, Rust, C++, SQL, MongoDB
-- **Frameworks**: React, Next, Vue, Flask, Django, PyTorch, Tensorflow, Scikit-learn, Tkinter, Electron
-- **Tools & Platforms**: Git, Firebase, Docker, Kubernetes, Google Cloud, AWS, Matplotlib, Numpy, Pandas
-- **Design**: Canva, LaTeX, Overleaf, Figma
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/prahaladanand/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-000000?logo=vercel&logoColor=white)](https://portfolio-website-seven-alpha-50.vercel.app/)
+[![Email](https://img.shields.io/badge/Email-B7410E?logo=gmail&logoColor=white)](mailto:prahaladanand@utexas.edu)
 
 ---
 
-## 🌟 Featured Projects
-## [🖊️ Collaborative Code Editor](https://github.com/PPilot2/collaborative-code-editor)
-### A web-based, multi-file code editor with live code execution, supporting multiple programming languages.
+## 🔬 Research interests
 
-## [📈 K_shot-GAN-synthetic-data](https://github.com/PPilot2/k_shot-GAN-synthetic-data)
-### Improving the generation of synthetic data in LLMs using k-shot prompting and a GAN.
+- Large language model evaluation and uncertainty estimation
+- Mechanistic interpretability (sparse autoencoders, activation steering)
+- Robotics and autonomous systems (ROS 2, navigation evaluation)
+- Applied machine learning for scientific and engineering problems
 
-## [🧑‍💻 Dev Extension](https://github.com/PPilot2/dev-extension)
-### Chrome extension which links to Github accounts in order to display prs.
+## 🌟 Selected work
 
-## [📊 JSON, CSV, and XML Data Generation](https://github.com/PPilot2/JSON-Visualizer)
-### Visualizes JSON, XML, and CSV data into beautiful flowcharts, trees, and data tables using GoJS.
+### MUSE — LLM Uncertainty Benchmarking
+A behavioral benchmark that distinguishes sources of uncertainty in large language models, evaluating models including Qwen, Llama, GPT-4o, and Claude.
 
-## [🕵️ Penicillium-detection-in-citrus-sinensis](https://github.com/PPilot2/Penicillium-detection-in-citrus-sinensis)
-### Improving the detection of penicillium in citrus sinensis with a CNN.
+### Sparse Autoencoder Steering of Mathematical Reasoning
+Steering mathematical reasoning in Gemma models with Gemma Scope sparse autoencoders and PyTorch. Related paper published at COLM and SciFM 2026.
+
+### [ROS 2 Autonomous Navigation Evaluation Framework](https://github.com/PPilot2/ROS---Navigation)
+C++ ROS 2 Jazzy / Nav2 toolkit for evaluating autonomous robot navigation: real-time odometry analytics, LiDAR obstacle monitoring, path-efficiency analysis, and waypoint trajectory logging to CSV. Built with Gazebo and RViz.
+
+### [Aegis-SRE](https://github.com/PPilot2/Aegis-SRE)
+Autonomous SRE incident-response engine (CockroachDB × AWS Hackathon): Prometheus telemetry diagnostics, RAG-grounded runbook retrieval over historical post-mortems, and Kubernetes remediation with distributed concurrency safety. Python, LangChain, Redis Streams, Docker.
+
+### [ExoVision](https://github.com/PPilot2/exovision)
+NASA Space Apps Challenge 2025 project: AI/ML model trained on open-source NASA exoplanet survey data to automatically identify exoplanet candidates.
+
+### [K-Shot GAN Synthetic Data](https://github.com/PPilot2/k_shot-GAN-synthetic-data)
+Improving synthetic data generation for LLMs using k-shot prompting combined with a GAN.
+
+### [Penicillium Detection in Citrus](https://github.com/PPilot2/Penicillium-detection-in-citrus-sinensis)
+CNN-based detection of Penicillium infection in *Citrus sinensis*.
+
 ---
 
-## Stats
-[![Prahalad's GitHub stats](https://github-readme-stats.vercel.app/api?username=PPilot2)]
+## 🛠️ Tools
+
+- **Languages:** Python, C++, JavaScript/TypeScript, Java, Rust, SQL
+- **ML / AI:** PyTorch, Hugging Face, scikit-learn, NumPy, Pandas, Matplotlib
+- **Robotics:** ROS 2, Nav2, Gazebo, RViz
+- **Software:** Git, Docker, React/Next.js, Flask, Firebase, Google Cloud, AWS
+- **Writing:** LaTeX, Overleaf
+
+## 🏎️ Beyond the repos
+
+- Vehicle telemetry with **Longhorn Racing Electric** (UT Austin Formula SAE)
+- Supersonic UAV software with **Texas Space Society**
+- Founding engineer at **ChromaCare** (ML-based early infection detection from sensor data)
+- HackTX 2026 prize winner (*Jon and the Beanstalk*)
+
+---
+
+📫 Reach me at **prahaladanand@utexas.edu**
