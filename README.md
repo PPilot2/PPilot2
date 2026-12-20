@@ -53,7 +53,7 @@ CNN-based detection of Penicillium infection in *Citrus sinensis*.
 
 ## 🏎️ Beyond the repos
 
-- Vehicle telemetry with **Longhorn Racing Electric** (UT Austin Formula SAE)
+- Vehicle telemetry and trackside engineering with **Longhorn Racing Electric** (UT Austin Formula SAE)
 - Supersonic UAV software with **Texas Space Society**
 - Founding engineer at **ChromaCare** (ML-based early infection detection from sensor data)
 - HackTX 2026 prize winner (*Jon and the Beanstalk*)
